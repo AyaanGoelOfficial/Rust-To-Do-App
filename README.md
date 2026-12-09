@@ -1,4 +1,4 @@
-# todo
+# To-Do
 
 A to-do list app for the terminal, written in Rust. Tasks are saved to a plain text file, so they're still there next time you run it.
 
